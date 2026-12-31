@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Junhui Peng — JP</title>
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#9562f4"/>
+      <stop offset=".54" stop-color="#713bcd"/>
+      <stop offset="1" stop-color="#4e2292"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#violet)"/>
+  <path fill="white" fill-rule="evenodd" d="M28 12h16a14 14 0 0 1 0 28h-8a14 14 0 0 1-28 0h8a6 6 0 0 0 12 0zm8 8v12h8a6 6 0 0 0 0-12z"/>
+  <path fill="#dcc9ff" d="m8 17 8-5 8 5-8 5Z"/>
+  <path fill="#b99aff" d="m8 21 8 5 8-5v4l-8 5-8-5Z"/>
+</svg>
