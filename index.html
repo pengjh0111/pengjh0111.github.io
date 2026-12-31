@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Junhui Peng · Hunan University</title>
+  <meta name="description" content="Junhui Peng is a graduate student in the CYCLE Lab at Hunan University. His research focuses on compilers, GPU scheduling, and efficient neural network inference.">
+  <meta name="author" content="Junhui Peng">
+  <meta property="og:title" content="Junhui Peng · Hunan University">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Machine learning systems, compilers, and efficient GPU inference. Research, publications, and news from Junhui Peng.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script>
+    const root = document.documentElement;
+    root.classList.add('js');
+    try {
+      if (localStorage.getItem('jp-theme') === 'dark') root.dataset.theme = 'dark';
+      if (localStorage.getItem('jp-lang') === 'zh') root.lang = 'zh';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 13.7A9 9 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M5 11l7-7 7 7m-7-7v16"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12.5" height="13" rx="2"/><path d="M15.5 5V4a1.3 1.3 0 0 0-1.3-1.3H4A1.3 1.3 0 0 0 2.7 4v10.2A1.3 1.3 0 0 0 4 15.5h1"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5zM13 2v7h7M8 13h8m-8 4h6"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path d="M3 14V9a2 2 0 0 1 2-2h5v7c0 3-1.5 5-5 6l-1-2c2-.8 3-2.5 3-4zM14 14V9a2 2 0 0 1 2-2h5v7c0 3-1.5 5-5 6l-1-2c2-.8 3-2.5 3-4z"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="orcid" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></symbol>
+  </svg>
+  <a class="skip" href="#about"><span lang="en">Skip to content</span><span lang="zh">跳至正文</span></a>
+  <header>
+    <div class="wrap topbar">
+      <nav id="nav" aria-label="Main">
+        <a href="#about" aria-current="location"><span lang="en">About</span><span lang="zh">简介</span></a>
+        <a href="#news"><span lang="en">News</span><span lang="zh">动态</span></a>
+        <a href="#publications"><span lang="en">Publications</span><span lang="zh">论文</span></a>
+        <a href="#projects"><span lang="en">Projects</span><span lang="zh">项目</span></a>
+        <a href="#experience"><span lang="en">Experience</span><span lang="zh">经历</span></a>
+        <a href="#honors"><span lang="en">Honors</span><span lang="zh">荣誉</span></a>
+      </nav>
+      <div class="tools js-only">
+        <button id="language" aria-label="切换到中文"><span lang="en">中文</span><span lang="zh">EN</span></button>
+        <button id="theme" aria-label="Dark mode"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></button>
+        <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#bars"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="about" aria-labelledby="name">
+      <div class="wrap intro">
+        <div class="bio">
+          <h1 id="name">Junhui Peng</h1>
+          <p lang="en">I’m a graduate student in the <a class="nowrap" href="https://cyclelaboratory.github.io/">CYCLE Lab</a> at <span class="nowrap">Hunan University</span>, where I’m advised by <a class="nowrap" href="https://csee.hnu.edu.cn/people/zhaojie">Prof. Jie Zhao</a>.</p>
+          <p lang="zh">我在湖南大学 <a href="https://cyclelaboratory.github.io/">CYCLE 实验室</a>攻读硕士学位，导师是<a href="https://csee.hnu.edu.cn/people/zhaojie">赵捷教授</a>。</p>
+          <p lang="en">I work on <strong>machine learning systems</strong> and <strong>compilers</strong> for efficient inference. In&nbsp;<a href="#jacquard">Jacquard</a>, I study how to adapt GPU schedules as a mixture-of-experts model routes tokens to different experts.</p>
+          <p lang="zh">我研究<strong>机器学习系统</strong>与<strong>编译器</strong>，关注如何提高神经网络的推理效率。在 <a href="#jacquard">Jacquard</a> 项目中，我研究如何根据混合专家模型的路由变化，动态调整 GPU 线程束之间的任务分配。</p>
+          <div class="contacts">
+            <span class="email">
+              <a href="mailto:pengjh0111@hnu.edu.cn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>pengjh0111@hnu.edu.cn</a>
+              <button class="js-only copy" data-copy="email" aria-label="Copy email"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+            </span>
+            <a href="https://github.com/pengjh0111"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+            <a href="https://orcid.org/0009-0006-7218-1930" rel="me"><svg class="icon" aria-hidden="true"><use href="#orcid"/></svg>ORCID</a>
+          </div>
+        </div>
+        <figure>
+          <div class="portrait"><img src="assets/junhui-peng.jpg" width="1080" height="1482" alt="Junhui Peng" fetchpriority="high"></div>
+          <figcaption><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span lang="en">Changsha, China</span><span lang="zh">中国 · 长沙</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="news" aria-labelledby="news-title">
+        <div class="heading">
+          <h2 id="news-title"><span lang="en">News</span><span lang="zh">最新动态</span></h2>
+        </div>
+        <ul class="events">
+          <li>
+            <time datetime="2026-12"><span lang="en">Dec 2026</span><span lang="zh">2026.12</span></time>
+            <span lang="en">I finished my internship at Huawei and received the <strong>Outstanding Intern Award</strong>.</span>
+            <span lang="zh">结束在华为的实习，获评<strong>优秀实习生</strong>。</span>
+          </li>
+          <li>
+            <time datetime="2026-11"><span lang="en">Nov 2026</span><span lang="zh">2026.11</span></time>
+            <span lang="en">Ke Yang <a href="https://cyclelaboratory.github.io/post/2026-11-04-micro2026-yangke/">presented our work on Helios</a> at <strong>MICRO 2026</strong> in Athens, Greece.</span>
+            <span lang="zh">杨可在希腊雅典举行的 <strong>MICRO 2026</strong> 上<a href="https://cyclelaboratory.github.io/post/2026-11-04-micro2026-yangke/">报告了我们的工作 Helios</a>。</span>
+          </li>
+          <li>
+            <time datetime="2026-06"><span lang="en">Jun 2026</span><span lang="zh">2026.06</span></time>
+            <span lang="en">Our paper on <a href="https://doi.org/10.1145/3806056">TileMind</a> appeared in <strong>ACM TACO</strong>.</span>
+            <span lang="zh"><a href="https://doi.org/10.1145/3806056">TileMind</a> 论文发表于 <strong>ACM TACO</strong>。</span>
+          </li>
+          <li>
+            <time datetime="2026-06"><span lang="en">Jun 2026</span><span lang="zh">2026.06</span></time>
+            <span lang="en">I joined Huawei’s Compiler and Programming Language Lab as an <a href="https://cyclelaboratory.github.io/post/2026-06-10-huawei-internship-offers/">AI compiler intern</a>.</span>
+            <span lang="zh">加入华为 2012 实验室基础软件院编译器与编程语言实验室，开始 <a href="https://cyclelaboratory.github.io/post/2026-06-10-huawei-internship-offers/">AI 编译器方向的实习</a>。</span>
+          </li>
+          <li>
+            <time datetime="2025-06"><span lang="en">Jun 2025</span><span lang="zh">2025.06</span></time>
+            <span lang="en">I attended <a href="https://cyclelaboratory.github.io/post/pldi2025/">PLDI 2025</a> in Seoul, South Korea.</span>
+            <span lang="zh">赴韩国首尔参加 <a href="https://cyclelaboratory.github.io/post/pldi2025/">PLDI 2025</a>。</span>
+          </li>
+          <li>
+            <time datetime="2025-06"><span lang="en">Jun 2025</span><span lang="zh">2025.06</span></time>
+            <span lang="en">I attended the <a href="https://cyclelaboratory.github.io/post/asiallvm2025/">Asia LLVM Developers’ Meeting</a> in Tokyo, Japan.</span>
+            <span lang="zh">赴日本东京参加 <a href="https://cyclelaboratory.github.io/post/asiallvm2025/">LLVM 亚洲开发者大会</a>。</span>
+          </li>
+        </ul>
+      </section>
+      <section id="publications" aria-labelledby="pub-title">
+        <div class="heading">
+          <h2 id="pub-title"><span lang="en">Publications</span><span lang="zh">发表论文</span></h2>
+          <small>* <span lang="en">Equal contribution</span><span lang="zh">同等贡献</span></small>
+        </div>
+        <article class="publication" id="helios">
+          <a class="paper-figure" href="assets/helios-fig2.png" aria-label="Enlarge Figure 2 — Overview of Helios">
+            <img src="assets/helios-fig2.png" width="1500" height="1192" alt="Figure 2. Overview of Helios" loading="lazy">
+            <svg aria-hidden="true" class="icon"><use href="#zoom"/></svg>
+          </a>
+          <div>
+            <div class="venue"><b>MICRO 2026</b><span lang="en">Athens, Greece</span><span lang="zh">希腊 · 雅典</span></div>
+            <h3><a href="https://doi.org/10.1109/MICRO67795.2026.00163">Efficient GPU Inference for Discrete Neural Networks</a></h3>
+            <p class="authors">Ke Yang*, Guanghui Song*, <strong>Junhui Peng</strong>, En Shao, Xia Zhao, Zhuo Tang, Kenli Li, and Jie Zhao</p>
+            <p lang="en">Helios specializes GPU primitives for discrete computation patterns, fuses operators, and uses CUDA Graphs to reduce launch overhead.</p>
+            <p lang="zh">Helios 针对离散神经网络的计算模式设计 GPU 原语，结合算子融合与 CUDA Graphs 降低内核启动开销。</p>
+            <div class="links">
+              <a href="https://doi.org/10.1109/MICRO67795.2026.00163"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a>
+              <a href="https://microarch.org/micro59/program/#viii-a"><span lang="en">Program</span><span lang="zh">会议日程</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+              <button class="cite js-only" aria-expanded="false" aria-controls="bib-helios"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+            </div>
+            <div id="bib-helios" class="bib" hidden>
+              <button class="copy" data-copy="citation" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+              <pre tabindex="0">@inproceedings{yang2026helios,
+  author    = {Ke Yang and Guanghui Song and Junhui Peng and En Shao and Xia Zhao and Zhuo Tang and Kenli Li and Jie Zhao},
+  title     = {Efficient {GPU} Inference for Discrete Neural Networks},
+  booktitle = {2026 59th IEEE/ACM International Symposium on Microarchitecture (MICRO)},
+  year      = {2026},
+  pages     = {2373--2387},
+  doi       = {10.1109/MICRO67795.2026.00163}
+}</pre>
+            </div>
+          </div>
+        </article>
+        <article class="publication" id="tilemind">
+          <a class="paper-figure" href="assets/tilemind-fig2.png" aria-label="Enlarge Figure 2 — TileMind workflow for the symm kernel">
+            <img src="assets/tilemind-fig2.png" width="1980" height="1227" alt="Figure 2. TileMind workflow for the symm kernel" loading="lazy">
+            <svg aria-hidden="true" class="icon"><use href="#zoom"/></svg>
+          </a>
+          <div>
+            <div class="venue"><b>ACM TACO 2026</b><span lang="en">Vol. 23, No. 2, Article 46</span><span lang="zh">第 23 卷第 2 期，第 46 篇</span></div>
+            <h3><a href="https://doi.org/10.1145/3806056">A Decoupled Analytical Model for Tile Size Selection in Affine Programs</a></h3>
+            <p class="authors">Shihan Yuan*, Zuoyan Zhang*, Guanghui Song, <strong>Junhui Peng</strong>, Feng Wang, Zhuo Tang, Kenli Li, and Jie Zhao</p>
+            <p lang="en">TileMind combines compiler analysis with runtime profiles to choose tile sizes. Across 20 PolyBench kernels, it achieved mean speedups of 1.49× in sequential execution and 1.33× in parallel execution over Pluto-tss.</p>
+            <p lang="zh">TileMind 结合编译分析与运行时剖析选择分块大小。在 20 个 PolyBench 内核上，相比 Pluto-tss，串行和并行执行的平均加速比分别为 1.49× 和 1.33×。</p>
+            <div class="links">
+              <a href="https://doi.org/10.1145/3806056"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a>
+              <button class="cite js-only" aria-expanded="false" aria-controls="bib-tilemind"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+            </div>
+            <div id="bib-tilemind" class="bib" hidden>
+              <button class="copy" data-copy="citation" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+              <pre tabindex="0">@article{yuan2026tilemind,
+  author    = {Shihan Yuan and Zuoyan Zhang and Guanghui Song and Junhui Peng and Feng Wang and Zhuo Tang and Kenli Li and Jie Zhao},
+  title     = {A Decoupled Analytical Model for Tile Size Selection in Affine Programs},
+  journal   = {ACM Transactions on Architecture and Code Optimization},
+  year      = {2026},
+  month     = jun,
+  volume    = {23},
+  number    = {2},
+  articleno = {46},
+  pages     = {1--25},
+  doi       = {10.1145/3806056}
+}</pre>
+            </div>
+          </div>
+        </article>
+      </section>
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="heading"><h2 id="projects-title"><span lang="en">Research Projects</span><span lang="zh">研究项目</span></h2></div>
+        <div class="project-tabs js-only" role="tablist" aria-labelledby="projects-title"></div>
+        <article class="project" id="tilemega">
+          <h3>TileMega</h3>
+          <img class="illustration" src="assets/tilemega.svg" width="240" height="156" alt="" loading="lazy">
+          <div>
+            <h4 lang="en">Megakernels for accelerators</h4><h4 lang="zh">面向加速器的巨型内核</h4>
+            <p lang="en">TileMega jointly optimizes how to divide a program into tiles and how to execute them. Its Coupled Tile Graph tracks how dependencies change with each decomposition, so the compiler can compare whole-program execution plans.</p>
+            <p lang="zh">TileMega 联合优化分块与执行计划。它用耦合分块图（CTG）描述不同划分方式下的块间依赖，使编译器能够比较全程序的执行方案。</p>
+          </div>
+        </article>
+        <article class="project" id="jacquard">
+          <h3>Jacquard</h3>
+          <img class="illustration" src="assets/jacquard.svg" width="240" height="156" alt="" loading="lazy">
+          <div>
+            <h4 lang="en">Warp scheduling for mixture-of-experts models</h4><h4 lang="zh">混合专家模型中的线程束调度</h4>
+            <p lang="en">Jacquard explores how to run an entire mixture-of-experts layer in one persistent GPU kernel. The compiler plans the execution, and the runtime reassigns work to warps as token routing changes.</p>
+            <p lang="zh">Jacquard 探索如何用一个持久化 GPU 内核执行完整的混合专家层。编译器预先规划执行方案，运行时再根据词元路由的变化调整各线程束的任务分配。</p>
+          </div>
+        </article>
+        <article class="project" id="chronos">
+          <h3>Chronos</h3>
+          <img class="illustration" src="assets/chronos.svg" width="240" height="156" alt="" loading="lazy">
+          <div>
+            <h4 lang="en">Scheduling spatiotemporal neural networks</h4><h4 lang="zh">时空神经网络调度</h4>
+            <p lang="en">Chronos groups spatial operators across time steps into temporal tiles and selectively fuses temporal operators. The scheduler exploits wavefront parallelism both within and across tiles.</p>
+            <p lang="zh">Chronos 将多个时间步的空间算子组织成时间块（tTile），并选择性融合时间算子，从而在块内和块间实现波前并行。</p>
+          </div>
+        </article>
+        <article class="project" id="helios-project">
+          <h3>Helios</h3>
+          <img class="illustration" src="assets/helios.svg" width="240" height="156" alt="" loading="lazy">
+          <div>
+            <h4 lang="en">Discrete neural networks</h4><h4 lang="zh">离散神经网络</h4>
+            <p lang="en">The Helios compiler selects GPU primitives for specific computation patterns and uses their execution characteristics to decide which operators to fuse.</p>
+            <p lang="zh">Helios 协同优化编译器和 GPU 执行方式。它为不同计算模式选择专用原语，并根据 GPU 上的执行特征决定算子融合策略。</p>
+            <a class="related" href="#helios"><svg class="icon" aria-hidden="true"><use href="#up"/></svg><span lang="en">View publication</span><span lang="zh">查看论文</span></a>
+          </div>
+        </article>
+        <article class="project" id="tilemind-project">
+          <h3>TileMind</h3>
+          <img class="illustration" src="assets/tilemind.svg" width="240" height="156" alt="" loading="lazy">
+          <div>
+            <h4 lang="en">Polyhedral compilation</h4><h4 lang="zh">多面体编译</h4>
+            <p lang="en">TileMind separates tile size selection from the compiler’s transformation pipeline. Its analytical model uses information from both the program and the target machine to improve data reuse.</p>
+            <p lang="zh">TileMind 将分块大小的选择与编译器变换流程解耦。分析模型结合程序与目标机器的特征选择分块大小，以提高数据复用率。</p>
+            <a class="related" href="#tilemind"><svg class="icon" aria-hidden="true"><use href="#up"/></svg><span lang="en">View publication</span><span lang="zh">查看论文</span></a>
+          </div>
+        </article>
+      </section>
+      <section id="experience" aria-labelledby="exp-title">
+        <div class="heading"><h2 id="exp-title"><span lang="en">Experience &amp; Education</span><span lang="zh">实习与教育经历</span></h2></div>
+        <article class="entry">
+          <div class="period"><span lang="en">Jun 2026 – Dec 2026</span><span lang="zh">2026.06 – 2026.12</span></div>
+          <div>
+            <h3><span lang="en">Huawei</span><span lang="zh">华为</span></h3>
+            <h4 lang="en">AI Compiler Intern</h4><h4 lang="zh">AI 编译器实习生</h4>
+            <p class="division" lang="en">Compiler and Programming Language Lab, Basic Software Institute, Huawei 2012 Laboratories</p>
+            <p class="division" lang="zh">2012 实验室 · 基础软件院 · 编译器与编程语言实验室</p>
+            <p lang="en">I worked on lowering Triton memory operations to AscendNPU-IR. I implemented support for tensor views and verified memory accesses at tensor boundaries.</p>
+            <p lang="zh">参与将 Triton 访存操作转换为 AscendNPU-IR，实现了对张量视图的支持，并验证了张量边界处的访存行为。</p>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="period"><span lang="en">Sep 2024 – Present</span><span lang="zh">2024.09 – 至今</span></div>
+          <div>
+            <h3><span lang="en">Hunan University</span><span lang="zh">湖南大学</span></h3>
+            <h4 lang="en">Integrated Master’s–PhD Program</h4><h4 lang="zh">硕博连读</h4>
+            <p lang="en">I’m currently in the master’s phase, studying Computer Technology with <a href="https://csee.hnu.edu.cn/people/zhaojie">Prof. Jie Zhao</a>. I expect to begin my PhD studies in 2027.</p>
+            <p lang="zh">现处于计算机技术专业硕士阶段，导师为<a href="https://csee.hnu.edu.cn/people/zhaojie">赵捷教授</a>，预计于 2027 年进入博士阶段。</p>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="period"><span lang="en">Sep 2020 – Jun 2024</span><span lang="zh">2020.09 – 2024.06</span></div>
+          <div>
+            <h3><span lang="en">Hunan University of Technology and Business</span><span lang="zh">湖南工商大学</span></h3>
+            <h4 lang="en">B.Eng. in Software Engineering</h4><h4 lang="zh">软件工程，工学学士</h4>
+          </div>
+        </article>
+      </section>
+      <section id="honors" aria-labelledby="honors-title">
+        <div class="heading"><h2 id="honors-title"><span lang="en">Honors &amp; Grants</span><span lang="zh">荣誉与资助</span></h2></div>
+        <ul class="events">
+          <li><time datetime="2026">2026</time>
+            <span lang="en"><strong>Outstanding Intern Award</strong>, Huawei</span>
+            <span lang="zh">华为优秀实习生</span></li>
+          <li><time datetime="2025-10"><span lang="en">Oct 2025</span><span lang="zh">2025.10</span></time>
+            <span lang="en">Second-Class Academic Scholarship for Master’s Students, Hunan University</span>
+            <span lang="zh">湖南大学硕士研究生二等学业奖学金</span></li>
+          <li><time datetime="2025">2025</time>
+            <span lang="en">Student Grant, ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)</span>
+            <span lang="zh">ACM SIGPLAN PLDI 学生资助</span></li>
+          <li><time datetime="2025">2025</time>
+            <span lang="en">Student Travel Grant, LLVM Foundation, Asia LLVM Developers’ Meeting</span>
+            <span lang="zh">LLVM 基金会亚洲开发者大会学生差旅资助</span></li>
+          <li><time datetime="2023-12"><span lang="en">Dec 2023</span><span lang="zh">2023.12</span></time>
+            <span lang="en">Scholarship for Graduating Students, Hunan University of Technology and Business</span>
+            <span lang="zh">湖南工商大学毕业生奖学金</span></li>
+          <li><time datetime="2023-12"><span lang="en">Dec 2023</span><span lang="zh">2023.12</span></time>
+            <span lang="en">Outstanding Student Award, Hunan University of Technology and Business</span>
+            <span lang="zh">湖南工商大学优秀学生</span></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Junhui Peng</span>
+      <a href="#about"><span lang="en">Back to top</span><span lang="zh">返回顶部</span><svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-labelledby="figure-title">
+    <div class="viewer-bar">
+      <h3 id="figure-title"></h3>
+      <a id="source-paper" class="action"><span lang="en">Paper</span><span lang="zh">原文</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      <button id="dismiss" aria-label="Close" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div class="zoom-area"><img alt=""></div>
+  </dialog>
+  <div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>
