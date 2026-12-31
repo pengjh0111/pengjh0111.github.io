@@ -203,16 +203,6 @@ if (requestedProject() !== -1) {
     if (requestedProject() !== -1) $('#projects').scrollIntoView({behavior: 'instant'});
   }, {once:true});
 }
-document.querySelectorAll('.bio a[href="#jacquard"]').forEach(link => {
-  link.addEventListener('click', e => {
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    e.preventDefault();
-    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
-    const index = projects.findIndex(project => project.id === link.hash.slice(1));
-    openProject(index);
-    tabs[index].focus({preventScroll: true});
-  });
-});
 window.addEventListener('hashchange', () => {
   if (requestedProject() !== -1) openProject(requestedProject());
 });
@@ -266,15 +256,14 @@ viewer.addEventListener('click', e => {
 });
 
 const tilt = matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
-document.querySelectorAll('.portrait, .illustration').forEach(image => {
-  image.addEventListener('pointermove', e => {
-    if (!tilt.matches || e.pointerType !== 'mouse') return;
-    const rect = image.getBoundingClientRect();
-    image.style.setProperty('--rx', (0.5 - (e.clientY - rect.top) / rect.height) * 9 + 'deg');
-    image.style.setProperty('--ry', ((e.clientX - rect.left) / rect.width - 0.5) * 11 + 'deg');
-  });
-  image.addEventListener('pointerleave', () => {
-    image.style.removeProperty('--rx');
-    image.style.removeProperty('--ry');
-  });
+const portrait = $('.portrait');
+portrait.addEventListener('pointermove', e => {
+  if (!tilt.matches || e.pointerType !== 'mouse') return;
+  const rect = portrait.getBoundingClientRect();
+  portrait.style.setProperty('--rx', (0.5 - (e.clientY - rect.top) / rect.height) * 9 + 'deg');
+  portrait.style.setProperty('--ry', ((e.clientX - rect.left) / rect.width - 0.5) * 11 + 'deg');
+});
+portrait.addEventListener('pointerleave', () => {
+  portrait.style.removeProperty('--rx');
+  portrait.style.removeProperty('--ry');
 });

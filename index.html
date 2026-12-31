@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Junhui Peng · Hunan University</title>
-  <meta name="description" content="Junhui Peng is a graduate student in the CYCLE Lab at Hunan University. His research focuses on compilers, GPU scheduling, and efficient neural network inference.">
+  <meta name="description" content="Junhui Peng is a PhD student in the CYCLE Lab at Hunan University. His research focuses on compilers, GPU scheduling, and efficient neural network inference.">
   <meta name="author" content="Junhui Peng">
   <meta property="og:title" content="Junhui Peng · Hunan University">
   <meta property="og:type" content="website">
@@ -48,7 +48,7 @@
         <a href="#publications"><span lang="en">Publications</span><span lang="zh">论文</span></a>
         <a href="#projects"><span lang="en">Projects</span><span lang="zh">项目</span></a>
         <a href="#experience"><span lang="en">Experience</span><span lang="zh">经历</span></a>
-        <a href="#honors"><span lang="en">Honors</span><span lang="zh">荣誉</span></a>
+        <a href="#honors"><span lang="en">Awards</span><span lang="zh">奖项</span></a>
       </nav>
       <div class="tools js-only">
         <button id="language" aria-label="切换到中文"><span lang="en">中文</span><span lang="zh">EN</span></button>
@@ -62,10 +62,12 @@
       <div class="wrap intro">
         <div class="bio">
           <h1 id="name">Junhui Peng</h1>
-          <p lang="en">I’m a graduate student in the <a class="nowrap" href="https://cyclelaboratory.github.io/">CYCLE Lab</a> at <span class="nowrap">Hunan University</span>, where I’m advised by <a class="nowrap" href="https://csee.hnu.edu.cn/people/zhaojie">Prof. Jie Zhao</a>.</p>
-          <p lang="zh">我在湖南大学 <a href="https://cyclelaboratory.github.io/">CYCLE 实验室</a>攻读硕士学位，导师是<a href="https://csee.hnu.edu.cn/people/zhaojie">赵捷教授</a>。</p>
-          <p lang="en">I work on <strong>machine learning systems</strong> and <strong>compilers</strong> for efficient inference. In&nbsp;<a href="#jacquard">Jacquard</a>, I study how to adapt GPU schedules as a mixture-of-experts model routes tokens to different experts.</p>
-          <p lang="zh">我研究<strong>机器学习系统</strong>与<strong>编译器</strong>，关注如何提高神经网络的推理效率。在 <a href="#jacquard">Jacquard</a> 项目中，我研究如何根据混合专家模型的路由变化，动态调整 GPU 线程束之间的任务分配。</p>
+          <p lang="en">I’m a PhD student in the <a class="nowrap" href="https://cyclelaboratory.github.io/">CYCLE Lab</a> at <span class="nowrap">Hunan University</span>, <span class="nowrap">advised by <a class="nowrap" href="https://csee.hnu.edu.cn/people/zhaojie">Prof. Jie Zhao</a>.</span></p>
+          <p lang="zh">我是湖南大学 <a href="https://cyclelaboratory.github.io/">CYCLE 实验室</a>的博士生（硕博连读），导师是<a href="https://csee.hnu.edu.cn/people/zhaojie">赵捷教授</a>。</p>
+          <p lang="en">I earned my B.Eng. in Software Engineering from Hunan University of Technology and Business in 2024. In 2026, I interned at Huawei’s Compiler and Programming Language Lab.</p>
+          <p lang="zh">我于 2024 年毕业于湖南工商大学软件工程专业，获工学学士学位。2026 年，我在华为编译器与编程语言实验室实习，参与 AI 编译器研发。</p>
+          <p lang="en">I work on <strong>machine learning systems</strong> and <strong>compilers</strong>, with a focus on efficient neural network inference.</p>
+          <p lang="zh">我的研究方向是<strong>机器学习系统</strong>与<strong>编译器</strong>，重点关注如何提高神经网络的推理效率。</p>
           <div class="contacts">
             <span class="email">
               <a href="mailto:pengjh0111@hnu.edu.cn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>pengjh0111@hnu.edu.cn</a>
@@ -87,6 +89,11 @@
           <h2 id="news-title"><span lang="en">News</span><span lang="zh">最新动态</span></h2>
         </div>
         <ul class="events">
+          <li>
+            <time datetime="2026-12"><span lang="en">Dec 2026</span><span lang="zh">2026.12</span></time>
+            <span lang="en">I received Huawei’s <strong>BiSheng Open Source Contribution Award</strong>.</span>
+            <span lang="zh">获得<strong>华为毕昇开源贡献奖</strong>。</span>
+          </li>
           <li>
             <time datetime="2026-12"><span lang="en">Dec 2026</span><span lang="zh">2026.12</span></time>
             <span lang="en">I finished my internship at Huawei and received the <strong>Outstanding Intern Award</strong>.</span>
@@ -191,36 +198,32 @@
         <div class="project-tabs js-only" role="tablist" aria-labelledby="projects-title"></div>
         <article class="project" id="tilemega">
           <h3>TileMega</h3>
-          <img class="illustration" src="assets/tilemega.svg" width="240" height="156" alt="" loading="lazy">
+          <h4 lang="en">Megakernels for accelerators</h4><h4 lang="zh">面向加速器的巨型内核</h4>
           <div>
-            <h4 lang="en">Megakernels for accelerators</h4><h4 lang="zh">面向加速器的巨型内核</h4>
             <p lang="en">TileMega jointly optimizes how to divide a program into tiles and how to execute them. Its Coupled Tile Graph tracks how dependencies change with each decomposition, so the compiler can compare whole-program execution plans.</p>
             <p lang="zh">TileMega 联合优化分块与执行计划。它用耦合分块图（CTG）描述不同划分方式下的块间依赖，使编译器能够比较全程序的执行方案。</p>
           </div>
         </article>
         <article class="project" id="jacquard">
           <h3>Jacquard</h3>
-          <img class="illustration" src="assets/jacquard.svg" width="240" height="156" alt="" loading="lazy">
+          <h4 lang="en">Warp scheduling for mixture-of-experts models</h4><h4 lang="zh">混合专家模型中的线程束调度</h4>
           <div>
-            <h4 lang="en">Warp scheduling for mixture-of-experts models</h4><h4 lang="zh">混合专家模型中的线程束调度</h4>
             <p lang="en">Jacquard explores how to run an entire mixture-of-experts layer in one persistent GPU kernel. The compiler plans the execution, and the runtime reassigns work to warps as token routing changes.</p>
             <p lang="zh">Jacquard 探索如何用一个持久化 GPU 内核执行完整的混合专家层。编译器预先规划执行方案，运行时再根据词元路由的变化调整各线程束的任务分配。</p>
           </div>
         </article>
         <article class="project" id="chronos">
           <h3>Chronos</h3>
-          <img class="illustration" src="assets/chronos.svg" width="240" height="156" alt="" loading="lazy">
+          <h4 lang="en">Scheduling spatiotemporal neural networks</h4><h4 lang="zh">时空神经网络调度</h4>
           <div>
-            <h4 lang="en">Scheduling spatiotemporal neural networks</h4><h4 lang="zh">时空神经网络调度</h4>
             <p lang="en">Chronos groups spatial operators across time steps into temporal tiles and selectively fuses temporal operators. The scheduler exploits wavefront parallelism both within and across tiles.</p>
             <p lang="zh">Chronos 将多个时间步的空间算子组织成时间块（tTile），并选择性融合时间算子，从而在块内和块间实现波前并行。</p>
           </div>
         </article>
         <article class="project" id="helios-project">
           <h3>Helios</h3>
-          <img class="illustration" src="assets/helios.svg" width="240" height="156" alt="" loading="lazy">
+          <h4 lang="en">Discrete neural networks</h4><h4 lang="zh">离散神经网络</h4>
           <div>
-            <h4 lang="en">Discrete neural networks</h4><h4 lang="zh">离散神经网络</h4>
             <p lang="en">The Helios compiler selects GPU primitives for specific computation patterns and uses their execution characteristics to decide which operators to fuse.</p>
             <p lang="zh">Helios 协同优化编译器和 GPU 执行方式。它为不同计算模式选择专用原语，并根据 GPU 上的执行特征决定算子融合策略。</p>
             <a class="related" href="#helios"><svg class="icon" aria-hidden="true"><use href="#up"/></svg><span lang="en">View publication</span><span lang="zh">查看论文</span></a>
@@ -228,9 +231,8 @@
         </article>
         <article class="project" id="tilemind-project">
           <h3>TileMind</h3>
-          <img class="illustration" src="assets/tilemind.svg" width="240" height="156" alt="" loading="lazy">
+          <h4 lang="en">Polyhedral compilation</h4><h4 lang="zh">多面体编译</h4>
           <div>
-            <h4 lang="en">Polyhedral compilation</h4><h4 lang="zh">多面体编译</h4>
             <p lang="en">TileMind separates tile size selection from the compiler’s transformation pipeline. Its analytical model uses information from both the program and the target machine to improve data reuse.</p>
             <p lang="zh">TileMind 将分块大小的选择与编译器变换流程解耦。分析模型结合程序与目标机器的特征选择分块大小，以提高数据复用率。</p>
             <a class="related" href="#tilemind"><svg class="icon" aria-hidden="true"><use href="#up"/></svg><span lang="en">View publication</span><span lang="zh">查看论文</span></a>
@@ -254,9 +256,9 @@
           <div class="period"><span lang="en">Sep 2024 – Present</span><span lang="zh">2024.09 – 至今</span></div>
           <div>
             <h3><span lang="en">Hunan University</span><span lang="zh">湖南大学</span></h3>
-            <h4 lang="en">Integrated Master’s–PhD Program</h4><h4 lang="zh">硕博连读</h4>
-            <p lang="en">I’m currently in the master’s phase, studying Computer Technology with <a href="https://csee.hnu.edu.cn/people/zhaojie">Prof. Jie Zhao</a>. I expect to begin my PhD studies in 2027.</p>
-            <p lang="zh">现处于计算机技术专业硕士阶段，导师为<a href="https://csee.hnu.edu.cn/people/zhaojie">赵捷教授</a>，预计于 2027 年进入博士阶段。</p>
+            <h4 lang="en">PhD Student · Integrated Master’s–PhD Program</h4><h4 lang="zh">博士研究生（硕博连读）</h4>
+            <p lang="en">CYCLE Lab, advised by <a href="https://csee.hnu.edu.cn/people/zhaojie">Prof. Jie Zhao</a></p>
+            <p lang="zh">CYCLE 实验室，导师为<a href="https://csee.hnu.edu.cn/people/zhaojie">赵捷教授</a></p>
           </div>
         </article>
         <article class="entry">
@@ -268,9 +270,12 @@
         </article>
       </section>
       <section id="honors" aria-labelledby="honors-title">
-        <div class="heading"><h2 id="honors-title"><span lang="en">Honors &amp; Grants</span><span lang="zh">荣誉与资助</span></h2></div>
+        <div class="heading"><h2 id="honors-title"><span lang="en">Honors &amp; Awards</span><span lang="zh">荣誉与奖项</span></h2></div>
         <ul class="events">
-          <li><time datetime="2026">2026</time>
+          <li><time datetime="2026-12"><span lang="en">Dec 2026</span><span lang="zh">2026.12</span></time>
+            <span lang="en"><strong>BiSheng Open Source Contribution Award</strong>, Huawei</span>
+            <span lang="zh"><strong>华为毕昇开源贡献奖</strong></span></li>
+          <li><time datetime="2026-12"><span lang="en">Dec 2026</span><span lang="zh">2026.12</span></time>
             <span lang="en"><strong>Outstanding Intern Award</strong>, Huawei</span>
             <span lang="zh">华为优秀实习生</span></li>
           <li><time datetime="2025-10"><span lang="en">Oct 2025</span><span lang="zh">2025.10</span></time>
