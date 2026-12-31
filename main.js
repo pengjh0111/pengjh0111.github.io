@@ -1,5 +1,18 @@
 const $ = selector => document.querySelector(selector);
 const nav = $('#nav');
+// News is dated by month. Include this month and the eleven preceding it.
+const today = new Date();
+const currentMonth = today.getFullYear() * 12 + today.getMonth();
+document.querySelectorAll('#news time').forEach(time => {
+  const [year, month] = time.dateTime.split('-').map(Number);
+  const age = currentMonth - (year * 12 + month - 1);
+  if (age < 0 || age >= 12) time.closest('li').remove();
+});
+if (!$('#news li')) {
+  $('#news').remove();
+  nav.querySelector('a[href="#news"]').remove();
+}
+
 const navLinks = [...nav.querySelectorAll('a')];
 const sections = navLinks.map(link => $(link.hash));
 const menu = $('#menu');
@@ -148,7 +161,7 @@ window.addEventListener('resize', () => {
 controls();
 markSection();
 
-// Keep all five project descriptions readable if scripting is disabled.
+// Keep project descriptions readable if scripting is disabled.
 const tabBar = $('.project-tabs');
 const projects = [...document.querySelectorAll('article.project')];
 const tabs = projects.map((panel, index) => {
